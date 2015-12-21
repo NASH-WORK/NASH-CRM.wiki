@@ -5,16 +5,16 @@ _表结构:crm.sql_
 
 ## 安装教程：
 
-1.把php文件拷贝到www目录下；
-2.把crm.sql文件导入到mysql数据库中；
-3.修改app/config(config-dev)/config.php文件里的数据库信息和目录信息，
+1.把php文件拷贝到www目录下；<br/>
+2.把crm.sql文件导入到mysql数据库中；<br/>
+3.修改app/config(config-dev)/config.php文件里的数据库信息和目录信息<br/>
 
 ## 项目说明：
 
-`app`：后台逻辑处理部分
-`crm`：前端页面部分
-`database`：数据库模块
-`framework`：后台基础框架
+`app`：后台逻辑处理部分<br/>
+`crm`：前端页面部分<br/>
+`database`：数据库模块<br/>
+`framework`：后台基础框架<br/>
 
 ## 特别说明：
 
