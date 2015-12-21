@@ -22,7 +22,7 @@ _表结构:crm.sql_
 
 ## 特别感谢：
 
-@ 此CRM系统的静态页面基于[materializecss](http://materializecss.com/)构建，在此特别感谢materializecss开发者提供相关框架
-@ 此系统在[纳什空间](http://www.nash.work)中被广泛的使用，并且相关人员积极给出建议，在此表示十分感谢他们的积极参与
+@ 此CRM系统的静态页面基于[materializecss](http://materializecss.com/)构建，在此特别感谢materializecss开发者提供相关框架<br/>
+@ 此系统在[纳什空间](http://www.nash.work)中被广泛的使用，并且相关人员积极给出建议，在此表示十分感谢他们的积极参与<br/>
 
 # enjoy～～
